@@ -28,19 +28,19 @@ AURA is a clothing e-commerce brand, and this dashboard is its translator: a ful
 
 <img src="page-overview.jpg" alt="Overview page" width="100%"/>
 
-The executive landing page. KPI cards put **Total Sales ($7M)**, **Total Profit ($4M)**, **Quantity Sold (215K)** and **Profit Margin (54%)** front and center, with segment mix, monthly profit trend and margin-by-segment visuals below so a decision-maker reads the health of the whole business in one glance.
+The executive landing page. KPI cards put **Total Sales ($7M)**, **Total Profit ($4M)**, **Quantity Sold (215K)** and **Profit Margin (54%)** front and center, with the monthly sales-and-profit trend, product-category performance and channel distribution below so a decision-maker reads the health of the whole business in one glance.
 
 ### 2. Product Performance - which products win?
 
 <img src="page-products.jpg" alt="Product Performance page" width="100%"/>
 
-The product story across **1.21K SKUs**: top category is **Hoodies & Sweatshirts**, average discount sits at **22.16%**, and a gender split shows **Men driving $4.02M (56.75%) vs Women $3.06M (43.25%)**. Top-5 and least-5 product leaderboards separate the stars from the stock sitting in warehouses that needs a marketing push (Jeans lead at ~$233K).
+The product story across **1.21K SKUs**: top category is **Hoodies & Sweatshirts**, average discount sits at **22.16%**, and a gender split shows **Men driving $4.02M (56.75%) vs Women $3.06M (43.25%)**. Top-5 and least-5 product leaderboards separate the stars from the stock sitting in warehouses that needs a marketing push (Hyperion Elements Jacket leads at $207K).
 
 ### 3. Retailers & Geo Insights - where is the money?
 
 <img src="page-retailers.jpg" alt="Retailers and Geo Insights page" width="100%"/>
 
-The distribution map across **786 retailers**: which partners bring in the most revenue, which regions perform (Buckinghamshire leads) and how sales spread across cities, with a geographic map plus retailer and region leaderboards.
+The distribution map across **786 retailers**: which partners bring in the most revenue (**Capital Thrpy & Spts Medcn Inc** leads the top-10), which regions perform (**Buckinghamshire** is the top region) and how sales and profit spread across regions, with retailer and regional leaderboards.
 
 ### 4. Logistics & Shipping - where does margin leak?
 
@@ -52,7 +52,7 @@ The shipping economics: **average delivery distance 98**, farthest retailer is *
 
 <img src="page-returns.jpg" alt="Returns and Quality Control page" width="100%"/>
 
-The loss-control page: **548 total returns, a 20% return rate and ~$91K in returned value**, broken down by month, retailer channel, category and city - the exact taps to close so revenue stops leaking.
+The loss-control page: **548 total returns, a 20% return rate and ~$91K in returned value**, broken down by retailer, channel and product category - the exact taps to close so revenue stops leaking.
 
 ---
 
