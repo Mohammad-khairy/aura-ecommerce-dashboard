@@ -1,0 +1,79 @@
+<svg width="1200" height="220" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0a14"/>
+      <stop offset="1" stop-color="#1c1030"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff2e88"/>
+      <stop offset="1" stop-color="#22e6ff"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="typeclip">
+      <rect x="0" y="-16" width="0" height="24">
+        <animate attributeName="width" values="0;16;32;48;64;80;96;112;128;144;160;176;192;208;224;240;256;272;288;304;320;336;352;368;384;400;416;432;448;464;480;496;512;528;544;560" keyTimes="0.0;0.0286;0.0571;0.0857;0.1143;0.1429;0.1714;0.2;0.2286;0.2571;0.2857;0.3143;0.3429;0.3714;0.4;0.4286;0.4571;0.4857;0.5143;0.5429;0.5714;0.6;0.6286;0.6571;0.6857;0.7143;0.7429;0.7714;0.8;0.8286;0.8571;0.8857;0.9143;0.9429;0.9714;1.0" dur="3.2s" begin="0.8s" fill="freeze" calcMode="discrete"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="220" rx="14" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="1197" height="217" rx="13" fill="none" stroke="url(#neon)" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- neon clothes hanger -->
+  <g transform="translate(70,34)" stroke="#ff2e88" stroke-width="4" fill="none" filter="url(#glow)" stroke-linecap="round">
+    <path d="M75 22 a14 14 0 1 0 -14 -14 a14 14 0 0 0 14 14"/>
+    <line x1="75" y1="22" x2="75" y2="34"/>
+    <path d="M75 34 L8 92 a6 6 0 0 0 4 10 L138 102 a6 6 0 0 0 4 -10 Z"/>
+    <animateTransform attributeName="transform" type="rotate" values="-4 75 8;4 75 8;-4 75 8" dur="5s" repeatCount="indefinite" additive="sum"/>
+  </g>
+  <!-- hanging rail -->
+  <line x1="20" y1="42" x2="230" y2="42" stroke="#22e6ff" stroke-width="3" opacity="0.7" filter="url(#glow)"/>
+
+  <!-- title -->
+  <text x="270" y="95" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="800" fill="#f5f0ff" letter-spacing="2" filter="url(#glow)">AURA<tspan fill="#ff2e88">.</tspan></text>
+  <text x="272" y="128" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#22e6ff" letter-spacing="6">APPAREL E-COMMERCE ANALYTICS</text>
+
+  <!-- typing line -->
+  <g transform="translate(272,168)" font-family="Consolas, Menlo, monospace" font-size="16">
+    <text x="0" y="0" fill="#8f86a8">$</text>
+    <g transform="translate(20,0)">
+      <g clip-path="url(#typeclip)">
+        <text x="0" y="0" fill="#22e6ff">turning scattered data into million-dollar decisions.</text>
+      </g>
+      <rect x="0" y="-13" width="9" height="18" fill="#22e6ff">
+        <animate attributeName="x" values="0;16;32;48;64;80;96;112;128;144;160;176;192;208;224;240;256;272;288;304;320;336;352;368;384;400;416;432;448;464;480;496;512;528;544;560" keyTimes="0.0;0.0286;0.0571;0.0857;0.1143;0.1429;0.1714;0.2;0.2286;0.2571;0.2857;0.3143;0.3429;0.3714;0.4;0.4286;0.4571;0.4857;0.5143;0.5429;0.5714;0.6;0.6286;0.6571;0.6857;0.7143;0.7429;0.7714;0.8;0.8286;0.8571;0.8857;0.9143;0.9429;0.9714;1.0" dur="3.2s" begin="0.8s" fill="freeze" calcMode="discrete"/>
+        <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="0.9s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- neon thread underline -->
+  <rect x="270" y="195" width="0" height="3" rx="1.5" fill="url(#neon)" filter="url(#glow)">
+    <animate attributeName="width" values="0;620" dur="1.2s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+  </rect>
+
+  <!-- floating KPI chips -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">
+    <g transform="translate(950,52)">
+      <rect width="190" height="34" rx="17" fill="#160f26" stroke="#ff2e88" stroke-width="1.5" opacity="0.95"/>
+      <text x="95" y="22" text-anchor="middle" fill="#ff6fae">$7M SALES</text>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(950,96)">
+      <rect width="190" height="34" rx="17" fill="#160f26" stroke="#22e6ff" stroke-width="1.5" opacity="0.95"/>
+      <text x="95" y="22" text-anchor="middle" fill="#7ceeff">54% MARGIN</text>
+      <animate attributeName="opacity" values="1;0.55;1" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(950,140)">
+      <rect width="190" height="34" rx="17" fill="#160f26" stroke="#b96bff" stroke-width="1.5" opacity="0.95"/>
+      <text x="95" y="22" text-anchor="middle" fill="#cf9dff">786 RETAILERS</text>
+      <animate attributeName="opacity" values="0.55;1;0.55" dur="3.1s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
