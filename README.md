@@ -29,6 +29,14 @@ AURA is a clothing e-commerce brand, and this dashboard is its translator: a ful
 
 ▶️ **[Watch the complete dashboard tour (2 min 12 s)](demo.mp4)**
 
+## The dashboard in motion
+
+<div align="center">
+  <img src="demo.gif" alt="Animated dashboard walkthrough" width="100%"/>
+</div>
+
+*Animated preview of the live dashboard - the full tour is in [demo.mp4](demo.mp4).*
+
 ## The dashboard, page by page
 
 ### 1. Overview - is the business healthy?
