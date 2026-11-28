@@ -18,6 +18,13 @@ AURA is a clothing e-commerce brand, and this dashboard is its translator: a ful
 - **1.21K** SKUs and **786** retailers
 - **548** returns tracked and explained
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## Full walkthrough video
 
 ▶️ **[Watch the complete dashboard tour (2 min 12 s)](demo.mp4)**
